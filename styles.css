@@ -1,0 +1,188 @@
+/* Базовая настройка */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F8FAFC;
+    color: #3B3C4A;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background-color: #FFFFFF;
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo span {
+    font-weight: bold;
+    font-size: 24px;
+    color: #3B3C4A;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav li {
+    margin-left: 20px;
+}
+
+nav a {
+    color: #3B3C4A;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #FF7E5F;
+}
+
+.btn-primary {
+    background-color: #FF7E5F;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #EA6D4E;
+}
+
+/* Геройская секция */
+.hero-section {
+    background-color: #FF7E5F;
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* Раздел услуг */
+.services-section {
+    background-color: #FFFFFF;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.service-card {
+    background-color: #FFF;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: left;
+}
+
+.service-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Особенности */
+.features-section {
+    background-color: #F8FAFC;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.feature-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.feature-item {
+    background-color: #FFF;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: left;
+}
+
+.feature-item h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Контакты */
+.contacts-section {
+    background-color: #FFFFFF;
+    padding: 50px 0;
+    text-align: center;
+}
+
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+/* Подвал */
+.footer {
+    background-color: #3B3C4A;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* Адаптивная мобильная версия */
+@media only screen and (max-width: 768px) {
+    nav ul {
+        flex-wrap: wrap;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .hero-section {
+        padding: 50px 0;
+    }
+
+    .services-grid,
+    .feature-list {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Современный банковский сайт</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container">
+        <a href="#" class="logo"><span>BankOnline</span></a>
+        <nav>
+          <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#features">Особенности</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <h1>Приветствуем Вас в BankOnline</h1>
+        <p>Удобство, безопасность и доверие — наши приоритеты.</p>
+        <a href="#services" class="btn-primary">Подробнее о наших услугах</a>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services-section">
+      <div class="container">
+        <h2>Наши основные услуги</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <h3>Дебетовые карты</h3>
+            <p>
+              Выбирайте среди множества карт с различными бонусами и
+              преимуществами.
+            </p>
+          </div>
+          <div class="service-card">
+            <h3>Кредитные карты</h3>
+            <p>
+              Получайте кредит легко и быстро с выгодными процентными ставками.
+            </p>
+          </div>
+          <div class="service-card">
+            <h3>Инвестиции</h3>
+            <p>
+              Размещайте деньги выгодно и защищённо с нашими инвестиционными
+              инструментами.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section id="features" class="features-section">
+      <div class="container">
+        <h2>Почему выбирают нас?</h2>
+        <div class="feature-list">
+          <div class="feature-item">
+            <h3>Безопасность</h3>
+            <p>
+              Защищённые транзакции и высокий уровень конфиденциальности ваших
+              данных.
+            </p>
+          </div>
+          <div class="feature-item">
+            <h3>Удобство</h3>
+            <p>Простота управления финансами прямо из мобильного приложения.</p>
+          </div>
+          <div class="feature-item">
+            <h3>Поддержка клиентов</h3>
+            <p>Профессиональная поддержка круглосуточно.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS SECTION -->
+    <section id="contacts" class="contacts-section">
+      <div class="container">
+        <h2>Свяжитесь с нами</h2>
+        <form action="/submit-form.php" method="post">
+          <input type="email" placeholder="Email" required />
+          <textarea
+            rows="4"
+            cols="50"
+            placeholder="Сообщение"
+            required
+          ></textarea>
+          <button type="submit" class="btn-primary">Отправить</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p>© 2025 BankOnline | Все права защищены</p>
+      </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
